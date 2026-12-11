@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nuvio-ivory: #FAF8F5;
+  --color-nuvio-alabaster: #F3EFE8;
+  --color-nuvio-surface: #FFFFFF;
+  --color-nuvio-obsidian: #161514;
+  --color-nuvio-charcoal: #2B2927;
+  --color-nuvio-taupe: #6E685F;
+  --color-nuvio-border: #E6E0D6;
+  --color-nuvio-gold: #B68D4C;
+  --color-nuvio-gold-dark: #967238;
+  --color-nuvio-gold-soft: #F6EFE2;
+
+  --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-nuvio-ivory);
+    color: var(--color-nuvio-obsidian);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.nuvio-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.nuvio-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.nuvio-scrollbar::-webkit-scrollbar-thumb {
+  background: #d8d0c3;
+  border-radius: 9999px;
+}
+
+.nuvio-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #b68d4c;
+}
