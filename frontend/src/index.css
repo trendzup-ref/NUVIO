@@ -1,0 +1,7 @@
+@import "./styles/admin.css";
+
+@theme {
+    --font-instrument: "Instrument Serif", serif;
+    --font-creapy: "Creapy", sans-serif;
+    --font-rexagus: "Rexagus", sans-serif;
+}

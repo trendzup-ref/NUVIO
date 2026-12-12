@@ -3,7 +3,7 @@ import { AdminLayout } from "../../components/admin/AdminLayout";
 import { AdminRoute } from "../../components/admin/AdminRoute";
 import { AuthProvider } from "../../context/AuthContext";
 import { ToastProvider } from "../../context/ToastContext";
-import { AdminLogin } from "./AdminLogin";
+import Login from "../auth/login";
 import { CategoriesPage } from "./CategoriesPage";
 import { CollectionsPage } from "./CollectionsPage";
 import { DashboardOverview } from "./DashboardOverview";
@@ -16,7 +16,7 @@ export const AdminRoutes = () => {
     <AuthProvider>
       <ToastProvider>
         <Routes>
-          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/login" element={<Login />} />
 
           <Route element={<AdminRoute />}>
             <Route path="/admin" element={<AdminLayout />}>

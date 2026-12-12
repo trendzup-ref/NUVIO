@@ -6,10 +6,14 @@ import "./App.css";
 import { AuthProvider } from "./context/AuthContext";
 import { ToastProvider } from "./context/ToastContext";
 
+// Auth Pages
+import Login from "./pages/auth/login";
+import Register from "./pages/auth/register";
+import Home from "./pages/customer/home"
+
 // Admin Layout, Guard & Pages
 import { AdminLayout } from "./components/admin/AdminLayout";
 import { AdminRoute } from "./components/admin/AdminRoute";
-import { AdminLogin } from "./pages/admin/AdminLogin";
 import { DashboardOverview } from "./pages/admin/DashboardOverview";
 import { ProductsPage } from "./pages/admin/ProductsPage";
 import { CategoriesPage } from "./pages/admin/CategoriesPage";
@@ -19,8 +23,16 @@ import { OrdersPage } from "./pages/admin/OrdersPage";
 
 const router = createBrowserRouter([
   {
-    path: "/admin/login",
-    element: <AdminLogin />,
+    path: "/login",
+    element: <Login />,
+  },
+  {
+    path: "/register",
+    element: <Register />,
+  },
+  {
+    path: "/",
+    element: <Home />,
   },
   {
     path: "/admin",

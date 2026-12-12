@@ -30,7 +30,7 @@ export const AdminLayout = () => {
   const handleLogout = async () => {
     await logout();
     toast.info("Signed out of NUVIO Admin");
-    navigate("/admin/login", { replace: true });
+    navigate("/login", { replace: true });
   };
 
   const renderNavLinks = (onItemClick) => (
